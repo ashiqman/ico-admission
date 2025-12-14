@@ -1,0 +1,54 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Raleway:ital,wght@0,100..900;1,100..900&family=Sora:wght@100..800&display=swap');
+
+/* Custom CSS */
+body {
+  font-family: 'Inter', Helvetica !important;
+  font-weight: 500;
+}
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: 'Inter', Helvetica !important;
+}
+.content-wrapper {
+    background-color: #f4f4f5 !important;
+}
+.main-sidebar {
+    background-color: #f4f4f5  !important;
+}
+
+.skin-blue .main-header .logo {
+    background-color: #374850 !important;
+}
+
+.skin-blue .main-header .navbar {
+    background-color: #374850 !important;
+}
+.box {
+    border-radius: 8px;
+    border-top: none !important;
+}
+/* Sidebar */
+
+.skin-blue .sidebar a {
+    color: #000 !important;
+}
+.sidebar-menu>li>a {
+    padding: 10px 5px 10px 20px;
+    margin: 5px;
+    border-radius: 8px;
+}
+.skin-blue .sidebar-menu>li:hover>a {
+    color: #fff !important;
+    background: #1e282c;
+}
+.sidebar-menu>li>a>.fa {
+    width: 20px;
+    background: #ffffff;
+    color: #a1a1a1;
+    padding: 5px 0;
+    margin-right: 10px;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 7px 0 rgba(0, 0, 0, 0.19);
+    text-align: center;
+}
